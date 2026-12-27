@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пятьдесят тонн инерции — Сцена IV</title>
+  <style>
+    :root {
+      --bg-color: #0b0c0e;
+      --surface-color: #131518;
+      --text-main: #e2e5ea;
+      --text-muted: #8a929e;
+      --accent-red: #d94136;
+      --accent-gold: #d4af37;
+      --border-color: #272b33;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-red), var(--accent-gold));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-red);
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f4f6f9;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--accent-gold);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-red);
+      color: #f4f6f9;
+    }
+
+    .scene-divider {
+      border: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+      margin: 2.4rem 0;
+    }
+
+    .order-box {
+      margin: 1.5rem 0;
+      padding: 1.1rem 1.4rem;
+      background-color: #0e1013;
+      border: 1px solid var(--border-color);
+      border-left: 3px solid var(--accent-gold);
+      border-radius: 6px;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: var(--accent-gold);
+    }
+
+    .telemetry-inline {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.9rem;
+      color: var(--accent-gold);
+      background-color: rgba(212, 175, 55, 0.08);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-gold);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Пятьдесят тонн инерции &middot; Сцена IV</span>
+      <h1>Инвентаризация по-поясному</h1>
+      <div class="meta-bar">
+        <span>Локация: Станция «Церера-Главный»</span>
+        <span>Статус: Ведомость № 418-Б</span>
+      </div>
+    </header>
+
+    <article>
+      <p>Первым делом пришлось заткнуть дыру в скафандре.</p>
+
+      <p>Марта не разжимала пальцев на перебитом шланге, пока бортинженер не подтянул к пульту ремонтный пенал и не намотал поверх резины три витка армированной самовулканизирующейся ленты. Шипение оборвалось. Датчик давления в шлеме перестал пищать и замер на отметке <span class="telemetry-inline">0,31 атм</span> &mdash; жить можно.</p>
+
+      <p>Но сам &laquo;Рудознатец-9&raquo; всё ещё крутился волчком вокруг продольной оси, а в правом борту зияла рваная дыра размером с грузовой контейнер, сквозь которую косо полосовал трюм слепящий луч далёкого Солнца.</p>
+
+      <p class="dialogue">&mdash; Пилот, гаси вращение! &mdash; передала Марта по внутренней связи, подтягиваясь на фале к переборке рубки. &mdash; Короткими импульсами на холодном газе, не трогай маршевый!</p>
+
+      <p>Корабль дёрнулся раз, другой, третий. Звёзды в проломе правого борта замедлили бег и замерли. Наступила тишина &mdash; та самая, густая и холодная тишина Пояса астероидов, в которой слышно только собственное дыхание и потрескивание остывающей титановой обшивки.</p>
+
+      <p>Оператора сенсоров затащили в шлюзовой тамбур и уложили в аварийный мешок. Уцелевший бортинженер заварил пробоину в контуре охлаждения, перебросив теплоноситель на резервный радиатор, а дыру в правом борту затянули многослойным кевларовым полотном на стальных талрепах и распорках &mdash; герметизировать пустой трюм до базы не имело смысла, главное было удержать силовой набор от скручивания при разгоне.</p>
+
+      <p>Через девять суток, хромая на половине тяги, с обгорелым правым бортом и пустой грузовой клеткой, &laquo;Рудознатец-9&raquo; вполз в док орбитальной станции &laquo;Церера-Главный&raquo;.</p>
+
+      <hr class="scene-divider">
+
+      <p>Через два дня Марта сидела в тесном, пропахшем дешёвым кофе кабинете начальника транспортного сектора. На столе перед ним лежал распечатанный на серой бумаге акт сдачи-приёмки груза с жирным красным штампом <em>&laquo;НЕДОСТАЧА: 50 000 кг&raquo;</em>, а на настенном мониторе светилась баллистическая карта окрестностей Паллады &mdash; двести пятьдесят крошечных жёлтых точек, растянувшихся вдоль орбиты на сорок тысяч километров.</p>
+
+      <p>Начальник сектора &mdash; сухой, лысый человек с лицом бухгалтера, который пережил три корпоративных слияния и ни разу не надевал скафандр, &mdash; медленно снял очки и посмотрел на Марту поверх стопки отчётов.</p>
+
+      <p class="dialogue">&mdash; С точки зрения службы безопасности, капитан Ковальски, вы герой, &mdash; произнёс он ровным, скрипучим голосом. &mdash; Отразили абордаж двух &laquo;Корсаров&raquo;, сохранили судно, реактор и три четверти экипажа. Премия вам уже начислена. Пятнадцать процентов к окладу.</p>
+
+      <p>Марта молчала, глядя на жёлтое облако точек на экране.</p>
+
+      <p class="dialogue">&mdash; А теперь о грустном, &mdash; продолжил начальник, пододвигая к себе акт с красным штампом. &mdash; Пятьдесят тонн рафинированного золота Психеи по контракту с земными верфями застрахованы только от полного уничтожения судна. Судно цело. Следовательно, груз считается не погибшим, а <em>временно утраченным по вине экипажа при маневрировании</em>. Неустойка за срыв сроков сдачи &mdash; полмиллиона кредитов в сутки, начиная со вчерашнего дня.</p>
+
+      <p class="dialogue">&mdash; Мы его не выкинули ради развлечения, &mdash; глухо сказала Марта. &mdash; Мы им отбились. Иначе сейчас это золото плавили бы пираты на Внешних рубежах, а нас бы списали в без вести пропавшие.</p>
+
+      <p class="dialogue">&mdash; В протоколе это учтено, &mdash; кивнул начальник и придвинул через стол планшет с приказом. &mdash; Именно поэтому вас не отдают под трибунал. Ремонтный док заварит вам борт за сорок восемь часов, заправит баки под завязку и выдаст три новых ручных маневровых ранца с клещевыми захватами. Послезавтра в ноль-шесть-ноль &laquo;Рудознатец-9&raquo; выходит обратно в сектор Паллады.</p>
+
+      <p>Марта уставилась на строчку внизу приказа:</p>
+
+      <div class="order-box">
+        Маршрутный лист № 418-Б. Сбор и погрузка рассеянного груза: 250 (двести пятьдесят) единиц. Срок закрытия ведомости: по факту сдачи 50 000,00 кг на весы терминала.
+      </div>
+
+      <p class="dialogue">&mdash; Вы шутите, &mdash; тихо выдохнула она. &mdash; Двести пятьдесят слитков по двести килограммов? Они разлетелись на сорок тысяч километров! Это же полгода болтаться в вакууме, ловить каждый кирпич сачком и таскать на себе в трюм!</p>
+
+      <p class="dialogue">&mdash; Пять месяцев и две недели, если будете работать в две смены без выходных, &mdash; поправил её начальник сектора, снова надевая очки. &mdash; Баллистики уже обсчитали каждый слиток по данным ваших радаров. В вакууме они никуда не денутся. Считайте это оплачиваемой командировкой, капитан. И да &mdash; пока не сдадите на весы последний, двести пятидесятый слиток, ваша премия заморожена. Свободны.</p>
+
+      <p>Марта вышла из кабинета в гулкий металлический коридор дока, где сварщики уже резали старые листы титана на правом борту &laquo;Рудознатца&raquo;, и достала из кармана комбинезона планшет с баллистической таблицей.</p>
+
+      <p>Напротив первой строчки стояло: <em>&laquo;Объект № 001. Масса: 200,04 кг. Относительная скорость: 14,2 м/с&raquo;</em>.</p>
+
+      <p>Она криво усмехнулась и пошла в оружейную сдавать дробовик &mdash; в ближайшие полгода из снаряжения им понадобятся только рулетки, лебёдки и весы.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="scene-3.html">&larr; Сцена III. Сорок четыре тонны в невесомости</a>
+      <a href="index.html">В оглавление &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+

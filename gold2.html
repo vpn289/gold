@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пятьдесят тонн инерции — Сцена II</title>
+  <style>
+    :root {
+      --bg-color: #0b0c0e;
+      --surface-color: #131518;
+      --text-main: #e2e5ea;
+      --text-muted: #8a929e;
+      --accent-red: #d94136;
+      --accent-gold: #d4af37;
+      --border-color: #272b33;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-red), var(--accent-gold));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-red);
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f4f6f9;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--accent-gold);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    article p {
+      margin-bottom: 1.25rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    article p.dialogue {
+      padding-left: 1rem;
+      border-left: 2px solid var(--accent-red);
+      color: #f4f6f9;
+    }
+
+    .nav-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-gold);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Пятьдесят тонн инерции &middot; Сцена II</span>
+      <h1>Золотая шрапнель</h1>
+      <div class="meta-bar">
+        <span>Маневр: Разворот 180&deg; (6 g)</span>
+        <span>Сброс: 30 слитков (6 000 кг Au)</span>
+      </div>
+    </header>
+
+    <article>
+      <p class="dialogue">&mdash; Сброс тяги! &mdash; рявкнула Марта, хватаясь за поручни ложемента. &mdash; Маневровые на полный разворот! Кормой вперёд!</p>
+
+      <p>Гул маршевого реактора оборвался мгновенно. Невесомость ударила по желудку, оторвав тела от гелевых подушек до упора ремней. В ту же секунду носовые и кормовые сопла холодного газа рявкнули в противофазе, швыряя стометровую тушу &laquo;Рудознатца-9&raquo; в крутой разворот вокруг центра масс.</p>
+
+      <p>Стальной каркас заскрипел от скручивания. За бронированными шторками иллюминаторов чёрная бездна с редкими иглами звёзд провернулась на сто восемьдесят градусов, и прямо по курсу вспыхнули две ослепительно-синие точки &mdash; факелы разгоняющихся рейдеров. Они неслись навстречу на относительной скорости в четыре километра в секунду, сходясь с обоих флангов, как челюсти капкана.</p>
+
+      <p class="dialogue">&mdash; Дистанция сто двадцать километров! &mdash; выкрикнул оператор сенсоров. &mdash; Левый &laquo;Корсар&raquo; наводит рельсотрон!</p>
+
+      <p class="dialogue">&mdash; Аварийный отстрел кормового люка &mdash; сейчас! &mdash; скомандовала Марта. &mdash; И разблокировать замки верхнего яруса грузовой клетки!</p>
+
+      <p>Пиропатроны срезали титановые болты на корме. Тяжёлая створка грузового отсека ушла в сторону, открывая зияющую чёрную пасть трюма прямо навстречу приближающимся перехватчикам.</p>
+
+      <p class="dialogue">&mdash; Пошёл! &mdash; прохрипела Марта. &mdash; Полный импульс на торможение!</p>
+
+      <p>Маршевый двигатель &mdash; теперь смотревший прямо в лоб преследователям &mdash; снова взревел на форсаже.</p>
+
+      <p>Перегрузка в шесть <em>g</em> вдавила экипаж в ложементы так, что хрустнули рёбра, а в глазах поплыли багровые круги. &laquo;Рудознатец&raquo; резко затормозил, сбрасывая скорость &mdash; но пятьдесят тонн золота за спиной продолжали нестись вперёд с прежней инерцией.</p>
+
+      <p>Сорванные с замков замковые балки разошлись с глухим лязгом. Тридцать тупых, тускло блестящих слитков по двести килограммов каждый &mdash; шесть тонн чистого металла с Психеи &mdash; выскользнули из титановой клетки, пронеслись вдоль направляющих трюма и вылетели в открытый кормовой люк веером смертоносных снарядов.</p>
+
+      <p>В вакууме не было ни дыма, ни огня &mdash; только беззвучный, стремительно расходящийся рой золотых кирпичей, летящих навстречу &laquo;Корсарам&raquo; со скоростью четырёх с половиной километров в секунду.</p>
+
+      <p>Пилоты рейдеров увидели на радарах облако мелких, сверхплотных отметок за три секунды до встречи.</p>
+
+      <p>Левый перехватчик рванул в сторону на пределе маневровых, но инерция не прощает ошибок. Один-единственный двухсоткилограммовый слиток ударил ему в скулу носового обтекателя.</p>
+
+      <p>На такой скорости золото сработало лучше любой кумулятивной боеголовки. Кинетический удар мгновенно испарил титановую обшивку и сам слиток в ослепительную вспышку раскалённой плазмы. &laquo;Корсар&raquo; переломился пополам &mdash; носовая секция с рубкой кувырком ушла в темноту, а кормовая вспыхнула, когда развороченный магнитный контур реактора выбросил наружу синий шар термоядерного топлива.</p>
+
+      <p class="dialogue">&mdash; Один готов! &mdash; прохрипел пилот &laquo;Рудознатца&raquo;, сплевывая кровь из прикушенной губы. &mdash; Второй ушёл вниз! Проскочил под облаком!</p>
+
+      <p>На тактическом экране уцелевший &laquo;Корсар&raquo; прошил рассеянный веер золота без единой царапины и на бешеном форсаже, гася скорость тормозными двигателями, пошёл на сближение впритирку к правому борту рудовоза.</p>
+
+      <p class="dialogue">&mdash; Глуши маршевый, иначе взорвёмся! &mdash; заорал бортинженер, глядя на мигающий алым экран реактора. &mdash; Температура активной зоны зашкаливает!</p>
+
+      <p>Марта дёрнула рычаг аварийного сброса тяги. Двигатель замолк, снова бросая корабль в невесомость &mdash; и в ту же секунду правый борт &laquo;Рудознатца&raquo; содрогнулся от четырёх глухих, тяжёлых ударов подряд.</p>
+
+      <p>Это были не снаряды. Стальные гарпуны абордажного захвата впились в обшивку грузового отсека, а следом корпус прорезал низкий, вибрирующий скрежет &mdash; к правому борту присасывался десантный шлюз &laquo;Корсара&raquo;, и резаки уже вгрызались в титановую броню.</p>
+
+      <p>Марта рванула пряжку ремней, оттолкнулась от ложемента и перехватила с крепления магнитный карабин и короткий дробовик с вольфрамовой картечью.</p>
+
+      <p class="dialogue">&mdash; В трюм! Все, кроме пилота! &mdash; бросила она в шлемофон, проверяя герметичность перчаток. &mdash; У них тридцать секунд, пока не прожгут внутреннюю переборку. Встречаем гостей!</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="scene-1.html">&larr; Сцена I. Пятьдесят тонн инерции</a>
+      <a href="scene-3.html">Сцена III. Сорок четыре тонны в невесомости &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
+

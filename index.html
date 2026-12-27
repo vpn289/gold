@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пятьдесят тонн инерции — Оглавление</title>
+  <style>
+    :root {
+      --bg-color: #0b0c0e;
+      --surface-color: #131518;
+      --card-bg: #191c20;
+      --text-main: #e2e5ea;
+      --text-muted: #8a929e;
+      --accent-red: #d94136;
+      --accent-gold: #d4af37;
+      --border-color: #272b33;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+      padding: 2.5rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 740px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.25rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-red), var(--accent-gold));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.75rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .series-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #f4f6f9;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 0.85rem;
+    }
+
+    .synopsis {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 630px;
+    }
+
+    .toc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .toc-card {
+      display: block;
+      text-decoration: none;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.35rem 1.5rem;
+      transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .toc-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-gold);
+      background-color: #1f2329;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .card-badge {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.76rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-red);
+      font-weight: 600;
+    }
+
+    .card-meta {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.75rem;
+      color: var(--accent-gold);
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #f4f6f9;
+      margin-bottom: 0.4rem;
+    }
+
+    .card-desc {
+      font-size: 0.92rem;
+      color: var(--text-main);
+      opacity: 0.88;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px dashed var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.35rem;
+      }
+
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="series-tag">Рудовоз «Рудознатец-9» // Пояс астероидов</span>
+      <h1>Пятьдесят тонн инерции</h1>
+      <p class="synopsis">Засада пиратских перехватчиков у Паллады, пятьдесят тонн золота с Психеи в трюме и жёсткий абордаж, после которого самая тяжёлая работа только начинается.</p>
+    </header>
+
+    <nav class="toc-list" aria-label="Оглавление рассказа">
+      <a href="scene-1.html" class="toc-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена I &middot; Боевая тревога</span>
+          <span class="card-meta">50 000 кг Au &middot; Разгон 5 g</span>
+        </div>
+        <div class="card-title">Пятьдесят тонн инерции</div>
+        <p class="card-desc">Два перехватчика выходят из тени Паллады, шрапнель турелей ПВО против торпед и удар рельсотрона в левый контур охлаждения.</p>
+      </a>
+
+      <a href="scene-2.html" class="toc-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена II &middot; Маневр</span>
+          <span class="card-meta">4,5 км/с &middot; 30 слитков</span>
+        </div>
+        <div class="card-title">Золотая шрапнель</div>
+        <p class="card-desc">Разворот кормой вперёд, отстрел люка и залп двухсоткилограммовыми слитками в лоб преследователям.</p>
+      </a>
+
+      <a href="scene-3.html" class="toc-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена III &middot; Абордаж</span>
+          <span class="card-meta">Вакуум &middot; 44 000 кг Au</span>
+        </div>
+        <div class="card-title">Сорок четыре тонны в невесомости</div>
+        <p class="card-desc">Перестрелка в разгерметизированном трюме, пробитый шланг скафандра и центробежная праща как последний аргумент.</p>
+      </a>
+
+      <a href="scene-4.html" class="toc-card">
+        <div class="card-top">
+          <span class="card-badge">Сцена IV &middot; Церера-Главный</span>
+          <span class="card-meta">Ведомость № 418-Б</span>
+        </div>
+        <div class="card-title">Инвентаризация по-поясному</div>
+        <p class="card-desc">Корпоративная бухгалтерия, замороженная премия и наряд на ручной сбор двухсот пятидесяти слитков в пустоте.</p>
+      </a>
+    </nav>
+
+    <footer>
+      <span>ГРУЗ: 250 СЛИТКОВ (ПСИХЕЯ)</span>
+      <span>ФАЙЛЫ: index.html &middot; scene-1.html &ndash; scene-4.html</span>
+    </footer>
+  </main>
+</body>
+</html>
+
